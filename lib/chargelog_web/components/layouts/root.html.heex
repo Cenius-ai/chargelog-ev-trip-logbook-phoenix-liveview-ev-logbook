@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="csrf-token" content={get_csrf_token()} />
+    <meta
+      name="description"
+      content="Chargelog is a self-hosted electric-vehicle logbook: drives, charging sessions, battery health and live vehicle state."
+    />
+    <meta name="color-scheme" content="light" />
+    <.live_title default="Chargelog" suffix=" · Chargelog EV Logbook">
+      {assigns[:page_title]}
+    </.live_title>
+    <link rel="icon" href={~p"/favicon.svg"} type="image/svg+xml" />
+    <link rel="apple-touch-icon" href={~p"/favicon.svg"} />
+    <link rel="stylesheet" href={~p"/assets/css/app.css"} />
+    <script type="module" src={~p"/assets/js/app.js"}>
+    </script>
+  </head>
+  <body>
+    {@inner_content}
+  </body>
+</html>

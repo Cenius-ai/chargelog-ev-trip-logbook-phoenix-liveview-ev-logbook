@@ -1,0 +1,56 @@
+<h2 class="auth-card__title" id="auth-title">Log in</h2>
+<p class="auth-card__sub">
+  Sign in to open your logbook. New here? <a class="link" href={~p"/register"}>Create an account</a>.
+</p>
+
+<p :if={@error} class="form-error" role="alert" id="login-error">{@error}</p>
+
+<form action={~p"/login"} method="post" class="stack" data-testid="login-form">
+  <input type="hidden" name="_csrf_token" value={get_csrf_token()} />
+
+  <div class="field">
+    <label class="field__label" for="email">Email</label>
+    <input
+      class="input"
+      type="email"
+      id="email"
+      name="user[email]"
+      value={@email}
+      autocomplete="username"
+      inputmode="email"
+      required
+      autofocus
+      aria-describedby={@error && "login-error"}
+    />
+  </div>
+
+  <div class="field">
+    <label class="field__label" for="password">Password</label>
+    <div class="input-group">
+      <input
+        class="input"
+        type="password"
+        id="password"
+        name="user[password]"
+        autocomplete="current-password"
+        required
+        minlength="5"
+      />
+      <button
+        type="button"
+        class="input-group__button"
+        data-password-toggle="password"
+        aria-label="Show password"
+        aria-pressed="false"
+      >
+        Show
+      </button>
+    </div>
+  </div>
+
+  <button type="submit" class="btn btn--primary btn--block">Log in</button>
+</form>
+
+<p class="auth-card__hint">
+  Demo: <code>cenius@cenius.ai</code> / <code>cenius</code> — seeded, ready to use.
+</p>

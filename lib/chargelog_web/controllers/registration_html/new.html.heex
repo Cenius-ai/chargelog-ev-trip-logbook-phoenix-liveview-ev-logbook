@@ -1,0 +1,48 @@
+<h2 class="auth-card__title" id="auth-title">Create your logbook</h2>
+<p class="auth-card__sub">
+  Already have an account? <a class="link" href={~p"/login"}>Log in</a>.
+</p>
+
+<form action={~p"/register"} method="post" class="stack" data-testid="register-form">
+  <input type="hidden" name="_csrf_token" value={get_csrf_token()} />
+
+  <.input
+    field={@form[:display_name]}
+    label="Your name"
+    hint="Shown in the top bar. Defaults to your email name."
+    autocomplete="name"
+    maxlength="80"
+  />
+
+  <.input
+    field={@form[:email]}
+    label="Email"
+    type="email"
+    autocomplete="username"
+    inputmode="email"
+    required
+  />
+
+  <.input
+    field={@form[:password]}
+    label="Password"
+    type="password"
+    autocomplete="new-password"
+    required
+    hint="At least 5 characters."
+  />
+
+  <.input
+    field={@form[:password_confirmation]}
+    label="Confirm password"
+    type="password"
+    autocomplete="new-password"
+    required
+  />
+
+  <button type="submit" class="btn btn--primary btn--block">Create account</button>
+</form>
+
+<p class="auth-card__hint">
+  Registering creates your own garage with one vehicle to start from.
+</p>
