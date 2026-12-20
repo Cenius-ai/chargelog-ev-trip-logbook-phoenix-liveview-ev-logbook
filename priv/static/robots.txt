@@ -1,0 +1,5 @@
+# Chargelog is a personal logbook. The demo instance is fine to index; a real
+# deployment holds your driving history, so add `Disallow: /` after deploying it
+# under your own domain.
+User-agent: *
+Allow: /
