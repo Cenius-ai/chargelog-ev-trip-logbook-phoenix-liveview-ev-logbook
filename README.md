@@ -25,7 +25,7 @@ _Local clone? See [Quick start](#quick-start) below. cenius.ai is the zero-setup
 
 ## Architecture
 
-No external services required: the entire book monitoring dashboard runs from this Elixir/Phoenix repo (105 files). Top-level layout: `config/`, `lib/`, `priv/`, `test/`. Kick off `./install.sh` to pull packages and seed the database, then the app is up. See [`INSTALL.md`](INSTALL.md) for complete setup instructions.
+No external services required: the entire book monitoring dashboard runs from this Elixir/Phoenix repo (93 files). Top-level layout: `config/`, `lib/`, `priv/`, `test/`. Kick off `./install.sh` to pull packages and seed the database, then the app is up. See [`INSTALL.md`](INSTALL.md) for complete setup instructions.
 
 ## Quick start
 
